@@ -19282,7 +19282,7 @@
         "y": 200,
         "wires": [
             [
-                "5edd186ce27e855d"
+                "88c7c812d82d7931"
             ],
             [
                 "4ec87b88c07178ee"
@@ -19320,22 +19320,20 @@
     },
     {
         "id": "4ec87b88c07178ee",
-        "type": "flogger",
+        "type": "file",
         "z": "2864a3ad124f74a0",
-        "name": "Full-Error-Log",
-        "logfile": "full-error-log",
-        "inputchoice": "fullmsg",
-        "inputobject": "payload",
-        "inputobjectType": "msg",
-        "inputmoustache": "Recieved payload {{payload}} and topic {{topic}}",
-        "loglevel": "INFO",
-        "logconfig": "8929498a4f6d4a2d",
-        "sendpane": "",
+        "name": "Full-Error-Log (Datei)",
         "x": 560,
         "y": 240,
         "wires": [
             []
-        ]
+        ],
+        "filename": "/config/node-red-logs/full-error-log",
+        "filenameType": "str",
+        "appendNewline": true,
+        "createDir": true,
+        "overwriteFile": "false",
+        "encoding": "none"
     },
     {
         "id": "sfw-inject-01",
@@ -19425,6 +19423,26 @@
             ],
             [
                 "ec459501ac480868"
+            ]
+        ]
+    },
+    {
+        "id": "88c7c812d82d7931",
+        "type": "function",
+        "z": "2864a3ad124f74a0",
+        "name": "Push-Rate-Limit (15min pro Fehlertext)",
+        "func": "const sig = (msg.payload && msg.payload.message) || '';\nconst now = Date.now();\nconst RATE_LIMIT_MS = 15 * 60 * 1000;\nconst lastSent = global.get('errorPushLastSent') || {};\nconst last = lastSent[sig] || 0;\nif (now - last < RATE_LIMIT_MS) {\n    return null;\n}\nlastSent[sig] = now;\nglobal.set('errorPushLastSent', lastSent);\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 470,
+        "y": 160,
+        "wires": [
+            [
+                "5edd186ce27e855d"
             ]
         ]
     }
