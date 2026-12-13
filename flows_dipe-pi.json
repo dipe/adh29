@@ -74,7 +74,7 @@
         "id": "2864a3ad124f74a0",
         "type": "tab",
         "label": "Fehler-Alarmierung",
-        "disabled": true,
+        "disabled": false,
         "info": "Fängt Fehler aus allen aktiven Tabs ab, filtert das bekannte kosmetische ha-sensor-NoConnectionError-Rauschen beim Deploy/Neustart (erste 15s), und pusht den Rest via notify.peter_only.",
         "env": []
     },
@@ -19257,7 +19257,16 @@
         "type": "link in",
         "z": "2864a3ad124f74a0",
         "name": "Fehler aus allen Tabs",
-        "links": [],
+        "links": [
+            "7248ca7a411ede0c",
+            "a2a20d3b00c86bb6",
+            "b0de5f575624c273",
+            "7f461f9f0073d654",
+            "115821e4fa11c2cf",
+            "8aaa3a744cf801c5",
+            "46226bf8db5c8a5a",
+            "661a3b0de7600372"
+        ],
         "x": 170,
         "y": 200,
         "wires": [
