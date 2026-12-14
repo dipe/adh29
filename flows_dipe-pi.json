@@ -3266,9 +3266,11 @@
         "z": "2788b93b.8a2f56",
         "name": "Lüftungstipp Balkon",
         "entityConfig": "ee6ea54639545c26",
-        "version": 0,
+        "version": 1,
         "state": "payload.hint",
         "stateType": "msg",
+        "available": "true",
+        "availableType": "bool",
         "attributes": [
             {
                 "property": "raum",
@@ -3310,9 +3312,11 @@
         "z": "2788b93b.8a2f56",
         "name": "Lüftungstipp Open Weather",
         "entityConfig": "7a55267900b1321d",
-        "version": 0,
+        "version": 1,
         "state": "payload.hint",
         "stateType": "msg",
+        "available": "true",
+        "availableType": "bool",
         "attributes": [
             {
                 "property": "raum",
@@ -3354,9 +3358,11 @@
         "z": "2788b93b.8a2f56",
         "name": "Lüftungstipp Treppenhaus Keller",
         "entityConfig": "3ba38bc29aa83fc6",
-        "version": 0,
+        "version": 1,
         "state": "payload.hint",
         "stateType": "msg",
+        "available": "true",
+        "availableType": "bool",
         "attributes": [
             {
                 "property": "raum",
@@ -3398,9 +3404,11 @@
         "z": "2788b93b.8a2f56",
         "name": "Lüftungstipp Fahrradkeller",
         "entityConfig": "f16ed142429c07d0",
-        "version": 0,
+        "version": 1,
         "state": "payload.hint",
         "stateType": "msg",
+        "available": "true",
+        "availableType": "bool",
         "attributes": [
             {
                 "property": "raum",
@@ -3442,9 +3450,11 @@
         "z": "2788b93b.8a2f56",
         "name": "Lüftungstipp Waschküche",
         "entityConfig": "16a0d343a238f7af",
-        "version": 0,
+        "version": 1,
         "state": "payload.hint",
         "stateType": "msg",
+        "available": "true",
+        "availableType": "bool",
         "attributes": [
             {
                 "property": "raum",
@@ -3486,9 +3496,11 @@
         "z": "2788b93b.8a2f56",
         "name": "Lüftungstipp Werkstatt",
         "entityConfig": "dafeca84f89b9f0e",
-        "version": 0,
+        "version": 1,
         "state": "payload.hint",
         "stateType": "msg",
+        "available": "true",
+        "availableType": "bool",
         "attributes": [
             {
                 "property": "raum",
@@ -3530,9 +3542,11 @@
         "z": "2788b93b.8a2f56",
         "name": "Lüftungstipp Küche",
         "entityConfig": "e8f56a76d9bc16a1",
-        "version": 0,
+        "version": 1,
         "state": "payload.hint",
         "stateType": "msg",
+        "available": "true",
+        "availableType": "bool",
         "attributes": [
             {
                 "property": "raum",
@@ -3574,9 +3588,11 @@
         "z": "2788b93b.8a2f56",
         "name": "Lüftungstipp Speisekammer",
         "entityConfig": "ebd1829208a504b3",
-        "version": 0,
+        "version": 1,
         "state": "payload.hint",
         "stateType": "msg",
+        "available": "true",
+        "availableType": "bool",
         "attributes": [
             {
                 "property": "raum",
@@ -3618,9 +3634,11 @@
         "z": "2788b93b.8a2f56",
         "name": "Lüftungstipp Wohnzimmer",
         "entityConfig": "48931df730f04af8",
-        "version": 0,
+        "version": 1,
         "state": "payload.hint",
         "stateType": "msg",
+        "available": "true",
+        "availableType": "bool",
         "attributes": [
             {
                 "property": "raum",
@@ -3662,9 +3680,11 @@
         "z": "2788b93b.8a2f56",
         "name": "Lüftungstipp Gäste WC",
         "entityConfig": "6e31803df90e50a5",
-        "version": 0,
+        "version": 1,
         "state": "payload.hint",
         "stateType": "msg",
+        "available": "true",
+        "availableType": "bool",
         "attributes": [
             {
                 "property": "raum",
@@ -3706,9 +3726,11 @@
         "z": "2788b93b.8a2f56",
         "name": "Lüftungstipp Bad",
         "entityConfig": "b6751bf3f7f1e3f3",
-        "version": 0,
+        "version": 1,
         "state": "payload.hint",
         "stateType": "msg",
+        "available": "true",
+        "availableType": "bool",
         "attributes": [
             {
                 "property": "raum",
@@ -3750,9 +3772,11 @@
         "z": "2788b93b.8a2f56",
         "name": "Lüftungstipp Büro OG",
         "entityConfig": "2ef1f4512cc6c7a9",
-        "version": 0,
+        "version": 1,
         "state": "payload.hint",
         "stateType": "msg",
+        "available": "true",
+        "availableType": "bool",
         "attributes": [
             {
                 "property": "raum",
@@ -3794,9 +3818,11 @@
         "z": "2788b93b.8a2f56",
         "name": "Lüftungstipp Schlafzimmer",
         "entityConfig": "63ada95b70681820",
-        "version": 0,
+        "version": 1,
         "state": "payload.hint",
         "stateType": "msg",
+        "available": "true",
+        "availableType": "bool",
         "attributes": [
             {
                 "property": "raum",
@@ -3838,9 +3864,11 @@
         "z": "2788b93b.8a2f56",
         "name": "Lüftungstipp Ankleidezimmer",
         "entityConfig": "8a5f73eaea809051",
-        "version": 0,
+        "version": 1,
         "state": "payload.hint",
         "stateType": "msg",
+        "available": "true",
+        "availableType": "bool",
         "attributes": [
             {
                 "property": "raum",
@@ -3882,9 +3910,11 @@
         "z": "2788b93b.8a2f56",
         "name": "Lüftungstipp Treppenhaus DG",
         "entityConfig": "9e928def4660e3da",
-        "version": 0,
+        "version": 1,
         "state": "payload.hint",
         "stateType": "msg",
+        "available": "true",
+        "availableType": "bool",
         "attributes": [
             {
                 "property": "raum",
@@ -3926,9 +3956,11 @@
         "z": "2788b93b.8a2f56",
         "name": "Lüftungstipp Bad DG",
         "entityConfig": "1fceea0e0618a489",
-        "version": 0,
+        "version": 1,
         "state": "payload.hint",
         "stateType": "msg",
+        "available": "true",
+        "availableType": "bool",
         "attributes": [
             {
                 "property": "raum",
@@ -3970,9 +4002,11 @@
         "z": "2788b93b.8a2f56",
         "name": "Lüftungstipp Gästezimmer",
         "entityConfig": "31f0b0732cd70590",
-        "version": 0,
+        "version": 1,
         "state": "payload.hint",
         "stateType": "msg",
+        "available": "true",
+        "availableType": "bool",
         "attributes": [
             {
                 "property": "raum",
@@ -4014,9 +4048,11 @@
         "z": "2788b93b.8a2f56",
         "name": "Lüftungstipp Turnhalle",
         "entityConfig": "6d46fafd480b376b",
-        "version": 0,
+        "version": 1,
         "state": "payload.hint",
         "stateType": "msg",
+        "available": "true",
+        "availableType": "bool",
         "attributes": [
             {
                 "property": "raum",
@@ -9984,9 +10020,11 @@
         "z": "062848eb6508a3a6",
         "name": "Status",
         "entityConfig": "cb6cd02c1121a1f3",
-        "version": 0,
+        "version": 1,
         "state": "payload",
         "stateType": "msg",
+        "available": "true",
+        "availableType": "bool",
         "attributes": [],
         "inputOverride": "allow",
         "outputProperties": [],
@@ -10002,9 +10040,11 @@
         "z": "062848eb6508a3a6",
         "name": "Schloss",
         "entityConfig": "3dd64cada379a7f1",
-        "version": 0,
+        "version": 1,
         "state": "payload",
         "stateType": "msg",
+        "available": "true",
+        "availableType": "bool",
         "attributes": [],
         "inputOverride": "allow",
         "outputProperties": [],
@@ -10020,9 +10060,11 @@
         "z": "062848eb6508a3a6",
         "name": "Log",
         "entityConfig": "4896152629755092",
-        "version": 0,
+        "version": 1,
         "state": "log",
         "stateType": "str",
+        "available": "true",
+        "availableType": "bool",
         "attributes": [
             {
                 "property": "text",
@@ -10144,13 +10186,15 @@
         "type": "ha-text",
         "z": "062848eb6508a3a6",
         "name": "PIN",
-        "version": 1,
+        "version": 2,
         "inputs": 0,
         "outputs": 1,
         "entityConfig": "11d165d564fb267d",
         "mode": "listen",
         "value": "",
         "valueType": "str",
+        "available": "true",
+        "availableType": "bool",
         "outputProperties": [],
         "x": 150,
         "y": 1600,
@@ -10466,9 +10510,11 @@
         "z": "062848eb6508a3a6",
         "name": "Schloss verriegelt",
         "entityConfig": "fe8f4aff08e01ba4",
-        "version": 0,
+        "version": 1,
         "state": "payload",
         "stateType": "msg",
+        "available": "true",
+        "availableType": "bool",
         "attributes": [],
         "inputOverride": "allow",
         "outputProperties": [],
@@ -13235,9 +13281,11 @@
         "z": "caf02dc9a5b73890",
         "name": "Status",
         "entityConfig": "0955c550549e94f5",
-        "version": 0,
+        "version": 1,
         "state": "payload",
         "stateType": "msg",
+        "available": "true",
+        "availableType": "bool",
         "attributes": [],
         "inputOverride": "allow",
         "outputProperties": [],
@@ -13253,9 +13301,11 @@
         "z": "caf02dc9a5b73890",
         "name": "Schloss",
         "entityConfig": "cf2a5120f35c5b85",
-        "version": 0,
+        "version": 1,
         "state": "payload",
         "stateType": "msg",
+        "available": "true",
+        "availableType": "bool",
         "attributes": [],
         "inputOverride": "allow",
         "outputProperties": [],
@@ -13271,9 +13321,11 @@
         "z": "caf02dc9a5b73890",
         "name": "Riegel",
         "entityConfig": "495a4003dfe6e75e",
-        "version": 0,
+        "version": 1,
         "state": "payload",
         "stateType": "msg",
+        "available": "true",
+        "availableType": "bool",
         "attributes": [],
         "inputOverride": "allow",
         "outputProperties": [],
@@ -13289,9 +13341,11 @@
         "z": "caf02dc9a5b73890",
         "name": "Log",
         "entityConfig": "464c31fb6ef86175",
-        "version": 0,
+        "version": 1,
         "state": "log",
         "stateType": "str",
+        "available": "true",
+        "availableType": "bool",
         "attributes": [
             {
                 "property": "text",
@@ -13566,13 +13620,15 @@
         "type": "ha-text",
         "z": "caf02dc9a5b73890",
         "name": "PIN",
-        "version": 1,
+        "version": 2,
         "inputs": 0,
         "outputs": 1,
         "entityConfig": "9a0ffd5fdba180a9",
         "mode": "listen",
         "value": "",
         "valueType": "str",
+        "available": "true",
+        "availableType": "bool",
         "outputProperties": [],
         "x": 150,
         "y": 1920,
@@ -13775,9 +13831,11 @@
         "z": "caf02dc9a5b73890",
         "name": "Kellertür verriegelt",
         "entityConfig": "2ec21463d7437a65",
-        "version": 0,
+        "version": 1,
         "state": "payload",
         "stateType": "msg",
+        "available": "true",
+        "availableType": "bool",
         "attributes": [],
         "inputOverride": "allow",
         "outputProperties": [],
@@ -15385,13 +15443,15 @@
         "type": "ha-text",
         "z": "55309aa5255fcdbf",
         "name": "Master-PIN",
-        "version": 1,
+        "version": 2,
         "inputs": 0,
         "outputs": 1,
         "entityConfig": "623c6dfee8abb7e4",
         "mode": "listen",
         "value": "",
         "valueType": "str",
+        "available": "true",
+        "availableType": "bool",
         "outputProperties": [],
         "x": 1030,
         "y": 200,
@@ -15404,13 +15464,15 @@
         "type": "ha-text",
         "z": "55309aa5255fcdbf",
         "name": "Name",
-        "version": 1,
+        "version": 2,
         "inputs": 0,
         "outputs": 1,
         "entityConfig": "c5f31c6e6d945da2",
         "mode": "listen",
         "value": "",
         "valueType": "str",
+        "available": "true",
+        "availableType": "bool",
         "outputProperties": [],
         "x": 1010,
         "y": 240,
@@ -15423,13 +15485,15 @@
         "type": "ha-text",
         "z": "55309aa5255fcdbf",
         "name": "PIN",
-        "version": 1,
+        "version": 2,
         "inputs": 0,
         "outputs": 1,
         "entityConfig": "35d60bab342f834a",
         "mode": "listen",
         "value": "",
         "valueType": "str",
+        "available": "true",
+        "availableType": "bool",
         "outputProperties": [],
         "x": 1010,
         "y": 280,
@@ -15494,9 +15558,11 @@
         "z": "55309aa5255fcdbf",
         "name": "Liste der PINs",
         "entityConfig": "58bc42e0e6274b03",
-        "version": 0,
+        "version": 1,
         "state": "liste",
         "stateType": "str",
+        "available": "true",
+        "availableType": "bool",
         "attributes": [
             {
                 "property": "text",
@@ -15518,9 +15584,11 @@
         "z": "55309aa5255fcdbf",
         "name": "Log",
         "entityConfig": "10c95fccaf154ba9",
-        "version": 0,
+        "version": 1,
         "state": "log",
         "stateType": "str",
+        "available": "true",
+        "availableType": "bool",
         "attributes": [
             {
                 "property": "text",
@@ -15953,9 +16021,11 @@
         "z": "fc93ef5a2502b341",
         "name": "Zeitstempel Haustür",
         "entityConfig": "e1720f592d93e426",
-        "version": 0,
+        "version": 1,
         "state": "payload",
         "stateType": "msg",
+        "available": "true",
+        "availableType": "bool",
         "attributes": [],
         "inputOverride": "allow",
         "outputProperties": [],
@@ -15971,9 +16041,11 @@
         "z": "fc93ef5a2502b341",
         "name": "Zeitstempel Kellertür",
         "entityConfig": "7a3828927d79efc2",
-        "version": 0,
+        "version": 1,
         "state": "payload",
         "stateType": "msg",
+        "available": "true",
+        "availableType": "bool",
         "attributes": [],
         "inputOverride": "allow",
         "outputProperties": [],
@@ -15989,9 +16061,11 @@
         "z": "fc93ef5a2502b341",
         "name": "Zeitstempel Balkon",
         "entityConfig": "2d0cfa4d7dfdc857",
-        "version": 0,
+        "version": 1,
         "state": "payload",
         "stateType": "msg",
+        "available": "true",
+        "availableType": "bool",
         "attributes": [],
         "inputOverride": "allow",
         "outputProperties": [],
@@ -16037,9 +16111,11 @@
         "z": "fc93ef5a2502b341",
         "name": "Verlauf Haustür",
         "entityConfig": "61343cee6427da70",
-        "version": 0,
+        "version": 1,
         "state": "payload",
         "stateType": "msg",
+        "available": "true",
+        "availableType": "bool",
         "attributes": [
             {
                 "property": "verlauf",
@@ -16133,9 +16209,11 @@
         "z": "fc93ef5a2502b341",
         "name": "Verlauf Kellertür",
         "entityConfig": "55fb83e22b1edf42",
-        "version": 0,
+        "version": 1,
         "state": "payload",
         "stateType": "msg",
+        "available": "true",
+        "availableType": "bool",
         "attributes": [
             {
                 "property": "verlauf",
@@ -16229,9 +16307,11 @@
         "z": "fc93ef5a2502b341",
         "name": "Verlauf Balkon",
         "entityConfig": "4dee2e961b3634d4",
-        "version": 0,
+        "version": 1,
         "state": "payload",
         "stateType": "msg",
+        "available": "true",
+        "availableType": "bool",
         "attributes": [
             {
                 "property": "verlauf",
@@ -16327,25 +16407,6 @@
         "sendPropertyType": "msg",
         "parameterCount": 2,
         "jimpFunction": "rotate",
-        "selectedJimpFunction": {
-            "name": "rotate",
-            "fn": "rotate",
-            "description": "rotate the image clockwise by a number of degrees. Optionally, a resize mode can be passed. If `false` is passed as the second parameter, the image width and height will not be resized.",
-            "parameters": [
-                {
-                    "name": "deg",
-                    "type": "num",
-                    "required": true,
-                    "hint": "the number of degrees to rotate the image by"
-                },
-                {
-                    "name": "mode",
-                    "type": "resizeMode|bool",
-                    "required": false,
-                    "hint": "resize mode or a boolean, if false then the width and height of the image will not be changed"
-                }
-            ]
-        },
         "x": 610,
         "y": 220,
         "wires": [
@@ -16410,25 +16471,6 @@
         "sendPropertyType": "msg",
         "parameterCount": 2,
         "jimpFunction": "rotate",
-        "selectedJimpFunction": {
-            "name": "rotate",
-            "fn": "rotate",
-            "description": "rotate the image clockwise by a number of degrees. Optionally, a resize mode can be passed. If `false` is passed as the second parameter, the image width and height will not be resized.",
-            "parameters": [
-                {
-                    "name": "deg",
-                    "type": "num",
-                    "required": true,
-                    "hint": "the number of degrees to rotate the image by"
-                },
-                {
-                    "name": "mode",
-                    "type": "resizeMode|bool",
-                    "required": false,
-                    "hint": "resize mode or a boolean, if false then the width and height of the image will not be changed"
-                }
-            ]
-        },
         "x": 550,
         "y": 400,
         "wires": [
@@ -16463,9 +16505,11 @@
         "z": "fc93ef5a2502b341",
         "name": "Verlauf Tier Haustür",
         "entityConfig": "f0d152ed1526e62f",
-        "version": 0,
+        "version": 1,
         "state": "payload",
         "stateType": "msg",
+        "available": "true",
+        "availableType": "bool",
         "attributes": [
             {
                 "property": "verlauf",
@@ -16559,9 +16603,11 @@
         "z": "fc93ef5a2502b341",
         "name": "Verlauf Tier Kellertür",
         "entityConfig": "ae894ee06dd804e7",
-        "version": 0,
+        "version": 1,
         "state": "payload",
         "stateType": "msg",
+        "available": "true",
+        "availableType": "bool",
         "attributes": [
             {
                 "property": "verlauf",
@@ -16655,9 +16701,11 @@
         "z": "fc93ef5a2502b341",
         "name": "Verlauf Tier Balkon",
         "entityConfig": "336917e7e0a653b9",
-        "version": 0,
+        "version": 1,
         "state": "payload",
         "stateType": "msg",
+        "available": "true",
+        "availableType": "bool",
         "attributes": [
             {
                 "property": "verlauf",
@@ -17620,25 +17668,6 @@
         "sendPropertyType": "msg",
         "parameterCount": 2,
         "jimpFunction": "rotate",
-        "selectedJimpFunction": {
-            "name": "rotate",
-            "fn": "rotate",
-            "description": "rotate the image clockwise by a number of degrees. Optionally, a resize mode can be passed. If `false` is passed as the second parameter, the image width and height will not be resized.",
-            "parameters": [
-                {
-                    "name": "deg",
-                    "type": "num",
-                    "required": true,
-                    "hint": "the number of degrees to rotate the image by"
-                },
-                {
-                    "name": "mode",
-                    "type": "resizeMode|bool",
-                    "required": false,
-                    "hint": "resize mode or a boolean, if false then the width and height of the image will not be changed"
-                }
-            ]
-        },
         "x": 670,
         "y": 1660,
         "wires": [
@@ -17690,6 +17719,52 @@
         "wires": [
             [
                 "76ece9c953dc3271"
+            ]
+        ]
+    },
+    {
+        "id": "c58c645cde359dbd",
+        "type": "server-events",
+        "z": "fc93ef5a2502b341",
+        "name": "HA-Client Events",
+        "server": "3e07f44559793d55",
+        "version": 3,
+        "exposeAsEntityConfig": "",
+        "eventType": "home_assistant_client",
+        "eventData": "",
+        "waitForRunning": false,
+        "outputProperties": [],
+        "x": 300,
+        "y": 60,
+        "wires": [
+            [
+                "6a1bdf9da664bae8"
+            ]
+        ]
+    },
+    {
+        "id": "6a1bdf9da664bae8",
+        "type": "function",
+        "z": "fc93ef5a2502b341",
+        "name": "Letzte Erkennung nach Reconnect erneut senden",
+        "func": "if (msg.payload !== 'states_loaded') {\n    return null;\n}\nconst haustuer = flow.get('kamera-haustuer-last-timestamp');\nconst kellertuer = flow.get('kamera-kellertuer-last-timestamp');\nconst balkon = flow.get('kamera-balkon-last-timestamp');\nreturn [\n    haustuer ? { payload: haustuer } : null,\n    kellertuer ? { payload: kellertuer } : null,\n    balkon ? { payload: balkon } : null,\n];",
+        "outputs": 3,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 570,
+        "y": 60,
+        "wires": [
+            [
+                "12de56d03968c7f7"
+            ],
+            [
+                "5fb1ab06c41c6559"
+            ],
+            [
+                "ec459501ac480868"
             ]
         ]
     },
@@ -19332,17 +19407,17 @@
         "type": "file",
         "z": "2864a3ad124f74a0",
         "name": "Full-Error-Log (Datei)",
-        "x": 560,
-        "y": 240,
-        "wires": [
-            []
-        ],
         "filename": "/config/node-red-logs/full-error-log",
         "filenameType": "str",
         "appendNewline": true,
         "createDir": true,
         "overwriteFile": "false",
-        "encoding": "none"
+        "encoding": "none",
+        "x": 560,
+        "y": 240,
+        "wires": [
+            []
+        ]
     },
     {
         "id": "sfw-inject-01",
@@ -19386,52 +19461,6 @@
         "wires": [
             [
                 "5edd186ce27e855d"
-            ]
-        ]
-    },
-    {
-        "id": "c58c645cde359dbd",
-        "type": "server-events",
-        "z": "fc93ef5a2502b341",
-        "name": "HA-Client Events",
-        "server": "3e07f44559793d55",
-        "version": 3,
-        "exposeAsEntityConfig": "",
-        "eventType": "home_assistant_client",
-        "eventData": "",
-        "waitForRunning": false,
-        "outputProperties": [],
-        "x": 300,
-        "y": 60,
-        "wires": [
-            [
-                "6a1bdf9da664bae8"
-            ]
-        ]
-    },
-    {
-        "id": "6a1bdf9da664bae8",
-        "type": "function",
-        "z": "fc93ef5a2502b341",
-        "name": "Letzte Erkennung nach Reconnect erneut senden",
-        "func": "if (msg.payload !== 'states_loaded') {\n    return null;\n}\nconst haustuer = flow.get('kamera-haustuer-last-timestamp');\nconst kellertuer = flow.get('kamera-kellertuer-last-timestamp');\nconst balkon = flow.get('kamera-balkon-last-timestamp');\nreturn [\n    haustuer ? { payload: haustuer } : null,\n    kellertuer ? { payload: kellertuer } : null,\n    balkon ? { payload: balkon } : null,\n];",
-        "outputs": 3,
-        "timeout": 0,
-        "noerr": 0,
-        "initialize": "",
-        "finalize": "",
-        "libs": [],
-        "x": 570,
-        "y": 60,
-        "wires": [
-            [
-                "12de56d03968c7f7"
-            ],
-            [
-                "5fb1ab06c41c6559"
-            ],
-            [
-                "ec459501ac480868"
             ]
         ]
     },
